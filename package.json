@@ -18,7 +18,7 @@
     "@actions/github": "^5.1.1",
     "@octokit/auth-app": "^4.0.7",
     "@octokit/request": "^6.2.2",
-    "axios": "^0.21.1",
+    "axios": "^0.34.0",
     "ensure-error": "^4.0.0",
     "is-base64": "^1.1.0"
   },
